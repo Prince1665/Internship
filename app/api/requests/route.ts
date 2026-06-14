@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { db } from '@/lib/db';
-import { modificationRequests } from '@/lib/schema';
+
 import { and, eq } from 'drizzle-orm';
 
 export async function GET() {
